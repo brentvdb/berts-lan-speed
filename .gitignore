@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+publish/
+*.user
+.vs/
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+
+# Output
+dist/
+
+# Python
+__pycache__/
